@@ -27,7 +27,7 @@
 <tr>
 <td width="49%" valign="top">
 <strong><a href="https://github.com/RuhaanB6/envoi">Envoi</a></strong>
-<br>A pen-pal app with timed delivery. I wanted to make digital communication feel like it has weight, and also learn databases and security. So my <a href="https://github.com/RuhaanB6/envoi/blob/master/backend/app/queries.py">queries</a> were written in raw SQL to understand them completely, and all authentication done from scratch
+<br>A pen-pal app with timed delivery. I wanted to make digital communication feel like it has weight, and also learn databases and security.
 <br><em>React, TypeScript, FastAPI</em>
 </td>
 <td width="49%" valign="top">
@@ -84,13 +84,13 @@ I’ve built full-stack applications with React and FastAPI, worked on accessibl
 
 ## What drives me
 
-I like finding out what happens underneath an abstraction. Take a quantum gate. On paper it might be a two-by-two matrix. For 20 qubits, I have 1,048,576 amplitudes. How do I pair them up to apply that little matrix? The indices in each pair differ in exactly one bit, the one for the target qubit.
+I like finding out what happens underneath an abstraction. Take a simple program. I could accept it as fact, or begin trying to learn and understand how computer architecture and CPU design makes things like that possible.
 
-That’s part of what I enjoyed about discrete mathematics, real analysis and the design and analysis of algorithms. I like having to explain why a method works before I trust the result.
+That’s part of what I enjoyed about discrete mathematics, real analysis and the design and analysis of algorithms. I like having to explain why a method works before I trust the result, and then extend these inherently very simple concepts to design complex systems.
 
 ## Around Purdue
 
-At **BoilerMake**, I’ve helped lead sponsorships and recruit organizers. For **CS Bridge**, I’ve reviewed Java labs and helped hire teaching assistants. I’ve also mentored students in **BYTES**. I’m an incoming **Purdue CS Student Ambassador**, starting in January 2027.
+At **BoilerMake**, I’ve helped lead sponsorships and recruit organizers. For **CS Bridge**, I’ve reviewed Java labs and helped hire teaching assistants. I’ve also mentored students in **BYTES**, and I’m a **Purdue CS Student Ambassador**
 
 I wrote sensor software for **Purdue Orbital** and studied quantitative finance with **BoilerQuant**.
 
