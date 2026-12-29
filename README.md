@@ -18,7 +18,7 @@
   <a href="https://ruhaan.dev/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/ruhaan-bhargav/">LinkedIn</a> ·
   <a href="https://github.com/RuhaanB6">GitHub</a> ·
-  <a href="mailto:ruhaanbhargav6@gmail.com">Email</a>
+  <a href="mailto:ruhaan.bhargav@outlook.com">Email</a>
 </p>
 
 ## Featured projects
