@@ -27,7 +27,7 @@
 <tr>
 <td width="49%" valign="top">
 <strong><a href="https://github.com/RuhaanB6/envoi">Envoi</a></strong>
-<br>A pen-pal app with timed delivery. My <a href="https://github.com/RuhaanB6/envoi/blob/master/backend/app/queries.py">PostgreSQL query</a> uses <code>SKIP LOCKED</code> so each worker picks up only unclaimed letters.
+<br>A pen-pal app with timed delivery. My <a href="https://github.com/RuhaanB6/envoi/blob/master/backend/app/queries.py">queries</a> were written in raw SQL to understand what is happening. I wanted to make digital communication feel like it has weight, and also learn databases and security.
 <br><em>React, TypeScript, FastAPI</em>
 </td>
 <td width="49%" valign="top">
