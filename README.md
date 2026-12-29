@@ -27,7 +27,7 @@
 <tr>
 <td width="49%" valign="top">
 <strong><a href="https://github.com/RuhaanB6/envoi">Envoi</a></strong>
-<br>A pen-pal app with timed delivery. My <a href="https://github.com/RuhaanB6/envoi/blob/master/backend/app/queries.py">queries</a> were written in raw SQL to understand what is happening. I wanted to make digital communication feel like it has weight, and also learn databases and security.
+<br>A pen-pal app with timed delivery. I wanted to make digital communication feel like it has weight, and also learn databases and security. So my <a href="https://github.com/RuhaanB6/envoi/blob/master/backend/app/queries.py">queries</a> were written in raw SQL to understand them completely, and all authentication done from scratch
 <br><em>React, TypeScript, FastAPI</em>
 </td>
 <td width="49%" valign="top">
