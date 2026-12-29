@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="36" viewBox="0 0 608 36">
+<style>
+svg{color:#356383}
+@media(prefers-color-scheme:dark){svg{color:#8ca9bc}}
+@keyframes type{0%{transform:translateX(0)}4%,100%{transform:translateX(100%)}}
+@keyframes show{0%,19.99%{visibility:visible}20%,100%{visibility:hidden}}
+@keyframes blink{50%{opacity:0}}
+.row{visibility:hidden;animation:show 25s infinite}
+.move{transform-box:fill-box;animation:type 25s infinite}
+.cursor{animation:blink 1s steps(2) infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.first{visibility:visible}.move{transform:translateX(100%)}.cursor{display:none}}
+</style>
+<g fill="currentColor" font-family="Courier New,Courier,monospace" font-weight="bold" font-size="20">
+<g class="row first" transform="translate(100 0)" style="animation-delay:0s">
+<clipPath id="line0"><rect class="move" style="animation-delay:0s;animation-timing-function:steps(34)" x="-408" width="408" height="36"/></clipPath>
+<text clip-path="url(#line0)" y="24" textLength="408" lengthAdjust="spacingAndGlyphs">building software across the stack</text>
+<g class="move" style="animation-delay:0s;animation-timing-function:steps(34)"><rect width="408" height="32" fill="none"/><rect class="cursor" width="2" y="7" height="21"/></g>
+</g>
+<g class="row " transform="translate(10 0)" style="animation-delay:5s">
+<clipPath id="line1"><rect class="move" style="animation-delay:5s;animation-timing-function:steps(49)" x="-588" width="588" height="36"/></clipPath>
+<text clip-path="url(#line1)" y="24" textLength="588" lengthAdjust="spacingAndGlyphs">exploring intelligent systems and computer vision</text>
+<g class="move" style="animation-delay:5s;animation-timing-function:steps(49)"><rect width="588" height="32" fill="none"/><rect class="cursor" width="2" y="7" height="21"/></g>
+</g>
+<g class="row " transform="translate(34 0)" style="animation-delay:10s">
+<clipPath id="line2"><rect class="move" style="animation-delay:10s;animation-timing-function:steps(45)" x="-540" width="540" height="36"/></clipPath>
+<text clip-path="url(#line2)" y="24" textLength="540" lengthAdjust="spacingAndGlyphs">turning mathematical theory into working code</text>
+<g class="move" style="animation-delay:10s;animation-timing-function:steps(45)"><rect width="540" height="32" fill="none"/><rect class="cursor" width="2" y="7" height="21"/></g>
+</g>
+<g class="row " transform="translate(58 0)" style="animation-delay:15s">
+<clipPath id="line3"><rect class="move" style="animation-delay:15s;animation-timing-function:steps(41)" x="-492" width="492" height="36"/></clipPath>
+<text clip-path="url(#line3)" y="24" textLength="492" lengthAdjust="spacingAndGlyphs">currently fascinated by quantum computing</text>
+<g class="move" style="animation-delay:15s;animation-timing-function:steps(41)"><rect width="492" height="32" fill="none"/><rect class="cursor" width="2" y="7" height="21"/></g>
+</g>
+<g class="row " transform="translate(130 0)" style="animation-delay:20s">
+<clipPath id="line4"><rect class="move" style="animation-delay:20s;animation-timing-function:steps(29)" x="-348" width="348" height="36"/></clipPath>
+<text clip-path="url(#line4)" y="24" textLength="348" lengthAdjust="spacingAndGlyphs">probably thinking about space</text>
+<g class="move" style="animation-delay:20s;animation-timing-function:steps(29)"><rect width="348" height="32" fill="none"/><rect class="cursor" width="2" y="7" height="21"/></g>
+</g>
+</g>
+</svg>

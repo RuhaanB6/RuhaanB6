@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222">
+<style>
+rect{fill:#fff} text{fill:#182734} .blue{stroke:#456e89} .gold{stroke:#967024}
+@media(prefers-color-scheme:dark){
+rect{fill:#0d1117} text{fill:#f0f6fc} .blue{stroke:#8ca9bc} .gold{stroke:#ceb888}
+}
+.phone{display:none}
+@media(max-width:560px){
+.phone{display:inline}.wide{display:none}
+.name{transform:translateY(-15px)}
+.waves{transform:translateY(184px) scaleY(.73);stroke-width:3.6}
+}
+</style>
+<rect width="960" height="222"/>
+<g text-anchor="middle" font-family="Helvetica,Arial,sans-serif">
+<text class="name" x="480" y="78" font-family="Georgia,Times New Roman,serif" font-size="79" font-weight="bold" letter-spacing="2">RUHAAN BHARGAV</text>
+<g class="phone" font-size="35">
+<text x="480" y="105">Software Engineering · Machine Intelligence</text>
+<text x="480" y="144">Security · Mathematics</text>
+</g>
+<text class="wide" x="480" y="117" font-size="25">Software Engineering · Machine Intelligence · Security · Mathematics</text>
+</g>
+<g class="waves" transform="translate(0 173)" fill="none" stroke-width="2.1">
+<path class="blue" opacity="0.45" d="M0 0C20 6 40 11 60 15S 100 22 120 23S 160 23 180 21S 220 16 240 14S 280 10 300 9S 340 8 360 8S 400 9 420 9S 460 7 480 5S 520 -1 540 -5S 580 -13 600 -17S 640 -23 660 -24S 700 -23 720 -21S 760 -15 780 -12S 820 -4 840 -2S 880 2 900 2S 940 1 960 0">
+</path>
+<path class="blue" opacity="0.55" d="M0 0C20 4 40 8 60 11S 100 19 120 22S 160 29 180 30S 220 32 240 31S 280 27 300 23S 340 12 360 6S 400 -6 420 -11S 460 -20 480 -22S 520 -25 540 -23S 580 -19 600 -16S 640 -9 660 -6S 700 -1 720 1S 760 2 780 2S 820 1 840 1S 880 0 900 0S 940 0 960 0">
+</path>
+<path class="blue" opacity="0.75" d="M0 0C20 7 40 14 60 20S 100 29 120 30S 160 30 180 28S 220 22 240 18S 280 12 300 10S 340 7 360 7S 400 6 420 5S 460 3 480 1S 520 -5 540 -9S 580 -17 600 -20S 640 -25 660 -25S 700 -23 720 -20S 760 -12 780 -7S 820 1 840 3S 880 6 900 5S 940 2 960 0">
+</path>
+<path class="blue" opacity="1" d="M0 0C20 6 40 12 60 17S 100 27 120 29S 160 33 180 33S 220 31 240 28S 280 22 300 18S 340 10 360 6S 400 -2 420 -6S 460 -13 480 -15S 520 -19 540 -20S 580 -20 600 -20S 640 -17 660 -15S 700 -10 720 -7S 760 -2 780 0S 820 3 840 4S 880 4 900 4S 940 1 960 0">
+</path>
+<path class="gold" opacity="1" d="M0 0C20 7 40 15 60 20S 100 30 120 32S 160 34 180 32S 220 27 240 24S 280 16 300 13S 340 8 360 6S 400 2 420 0S 460 -4 480 -6S 520 -12 540 -14S 580 -20 600 -21S 640 -23 660 -22S 700 -18 720 -15S 760 -7 780 -3S 820 3 840 5S 880 7 900 6S 940 2 960 0">
+</path>
+</g>
+</svg>

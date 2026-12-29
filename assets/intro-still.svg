@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="36" viewBox="0 0 608 36">
+<style>
+text{fill:#356383}
+@media(prefers-color-scheme:dark){text{fill:#8ca9bc}}
+</style>
+<text x="304" y="24" text-anchor="middle" font-family="Courier New,Courier,monospace"
+ font-weight="bold" font-size="20">building software across the stack</text>
+</svg>
